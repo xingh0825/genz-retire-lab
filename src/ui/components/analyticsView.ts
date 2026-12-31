@@ -37,7 +37,6 @@ export function renderAnalyticsView(container: HTMLElement, options: AnalyticsVi
 
   // 养老金组成占比
   const basicVal = pickBasisValue(pensionResult.firstMonthPension.basic, basis);
-  const acctVal = pickBasisValue(pensionResult.firstMonthPension.personalAccount, basis);
   const totalPensionMonthly = pickBasisValue(pensionResult.firstMonthPension.total, basis);
   const basicPct = totalPensionMonthly > 0 ? (basicVal / totalPensionMonthly) * 100 : 50;
   const acctPct = Math.max(0, 100 - basicPct);
