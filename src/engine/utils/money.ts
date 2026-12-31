@@ -36,12 +36,12 @@ export function percentile(sortedValues: readonly number[], p: number): number {
 }
 
 /** 计算 P10/P25/P50/P75/P90 分位数及均值 */
-export function computePercentileBand(values: readonly number[]): PercentileBand {
+export function computePercentileBand(values: readonly number[] | Float64Array): PercentileBand {
   const n = values.length;
   if (n === 0) {
     return { p10: 0, p25: 0, p50: 0, p75: 0, p90: 0, mean: 0 };
   }
-  const sorted = [...values].sort((a, b) => a - b);
+  const sorted = Array.from(values).sort((a, b) => a - b);
   let sum = 0;
   for (let i = 0; i < n; i++) {
     sum += sorted[i];

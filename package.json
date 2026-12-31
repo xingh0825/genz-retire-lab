@@ -1,17 +1,22 @@
 {
   "name": "genz-retire-lab",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Z世代养老战略规划局 — 中立、公式透明、纯前端本地计算的个人养老财务压力测试沙盘",
   "type": "module",
   "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
     "test": "vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "deploy": "pnpm build && wrangler deploy"
   },
   "devDependencies": {
     "typescript": "^5.7.2",
     "vite": "^6.0.0",
-    "vitest": "^2.1.8"
+    "vitest": "^2.1.8",
+    "wrangler": "^4.20.0"
   }
 }
