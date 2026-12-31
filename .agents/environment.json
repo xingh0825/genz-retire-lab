@@ -1,0 +1,3 @@
+{
+  "install": "test -f .agents/skills/ui-ux-pro-max/SKILL.md && python3 -B .agents/skills/ui-ux-pro-max/scripts/search.py --help >/dev/null"
+}
